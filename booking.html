@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Запись на приём - ОМЕГА</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <button class="back-btn" onclick="history.back()">←</button>
+            <h1 class="page-title">Запись на приём</h1>
+            <div></div>
+        </div>
+    </header>
+
+    <main class="booking-content">
+        <!-- Шаг 1: Выбор услуги -->
+        <section class="booking-step active" id="step1">
+            <h2 class="step-title">Выберите услугу</h2>
+            <div class="services-list">
+                <div class="service-item" data-service="implantation">
+                    <span class="service-icon">🦷</span>
+                    <div class="service-info">
+                        <h3>Имплантация зубов</h3>
+                        <p>от 35 000 ₽</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+                <div class="service-item" data-service="treatment">
+                    <span class="service-icon">💊</span>
+                    <div class="service-info">
+                        <h3>Лечение зубов</h3>
+                        <p>от 5 000 ₽</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+                <div class="service-item" data-service="prosthetics">
+                    <span class="service-icon">👄</span>
+                    <div class="service-info">
+                        <h3>Протезирование</h3>
+                        <p>от 18 000 ₽</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+                <div class="service-item" data-service="whitening">
+                    <span class="service-icon">✨</span>
+                    <div class="service-info">
+                        <h3>Отбеливание</h3>
+                        <p>от 12 000 ₽</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+                <div class="service-item" data-service="hygiene">
+                    <span class="service-icon">🧼</span>
+                    <div class="service-info">
+                        <h3>Профессиональная гигиена</h3>
+                        <p>от 3 500 ₽</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+                <div class="service-item" data-service="orthodontics">
+                    <span class="service-icon">🦷</span>
+                    <div class="service-info">
+                        <h3>Исправление прикуса</h3>
+                        <p>от 80 000 ₽</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+                <div class="service-item" data-service="kids">
+                    <span class="service-icon">👶</span>
+                    <div class="service-info">
+                        <h3>Детская стоматология</h3>
+                        <p>от 3 000 ₽</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+                <div class="service-item" data-service="consultation">
+                    <span class="service-icon">💬</span>
+                    <div class="service-info">
+                        <h3>Консультация</h3>
+                        <p>БЕСПЛАТНО</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Шаг 2: Выбор даты -->
+        <section class="booking-step" id="step2">
+            <h2 class="step-title">Выберите дату</h2>
+            <div class="calendar" id="calendar"></div>
+        </section>
+
+        <!-- Шаг 3: Выбор времени -->
+        <section class="booking-step" id="step3">
+            <h2 class="step-title">Выберите время</h2>
+            <div class="time-slots" id="timeSlots"></div>
+        </section>
+
+        <!-- Шаг 4: Контактные данные -->
+        <section class="booking-step" id="step4">
+            <h2 class="step-title">Ваши данные</h2>
+            <form class="booking-form" id="bookingForm">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" placeholder="Иван Иванов" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Номер телефона</label>
+                    <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required>
+                </div>
+                <div class="form-group">
+                    <label for="comment">Комментарий (необязательно)</label>
+                    <textarea id="comment" placeholder="Дополнительная информация" rows="3"></textarea>
+                </div>
+            </form>
+        </section>
+
+        <!-- Шаг 5: Подтверждение -->
+        <section class="booking-step" id="step5">
+            <div class="confirmation">
+                <div class="confirmation-icon">✅</div>
+                <h2>Подтвердите запись</h2>
+                <div class="booking-summary" id="bookingSummary"></div>
+                <button class="confirm-btn" id="confirmBtn">Подтвердить запись</button>
+            </div>
+        </section>
+
+        <!-- Шаг 6: Успех -->
+        <section class="booking-step" id="step6">
+            <div class="success">
+                <div class="success-icon">🎉</div>
+                <h2>Запись успешно создана!</h2>
+                <p class="success-message">Мы отправили вам подтверждение в Telegram</p>
+                <div class="success-details" id="successDetails"></div>
+                <button class="home-btn" onclick="window.location.href='index.html'">На главную</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/booking.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Стоматология ОМЕГА</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-icon">Ω</span>
+                <span class="logo-text">Стоматология ОМЕГА</span>
+            </div>
+            <button class="header-menu" id="menuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Главная кнопка записи -->
+        <button class="booking-btn" id="bookingBtn">
+            📅 Записаться на приём
+        </button>
+
+        <!-- Карточки функций -->
+        <div class="cards-grid">
+            <!-- Врачи -->
+            <div class="card card-doctors" data-page="doctors">
+                <div class="card-content">
+                    <h3 class="card-title">Врачи</h3>
+                    <div class="doctors-avatars">
+                        <div class="avatar avatar-1">👨‍⚕️</div>
+                        <div class="avatar avatar-2">👩‍⚕️</div>
+                        <div class="avatar avatar-3">👨‍⚕️</div>
+                        <div class="avatar avatar-4">👩‍⚕️</div>
+                        <div class="avatar avatar-5">👨‍⚕️</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Оплаты -->
+            <div class="card card-payments" data-page="payments">
+                <div class="card-content">
+                    <div class="payment-icon">💳</div>
+                    <h3 class="card-title">Оплаты</h3>
+                </div>
+            </div>
+
+            <!-- Приёмы -->
+            <div class="card card-appointments" data-page="appointments">
+                <div class="card-content">
+                    <div class="appointment-icon">📋</div>
+                    <h3 class="card-title">Приёмы</h3>
+                    <p class="card-subtitle">История визитов</p>
+                </div>
+            </div>
+
+            <!-- Доки -->
+            <div class="card card-documents" data-page="documents">
+                <div class="card-content">
+                    <div class="document-icon">📄</div>
+                    <h3 class="card-title">Доки</h3>
+                </div>
+            </div>
+
+            <!-- Снимки -->
+            <div class="card card-xrays" data-page="xrays">
+                <div class="card-content">
+                    <div class="xray-icon">🦷</div>
+                    <h3 class="card-title">Снимки</h3>
+                    <div class="xray-badge">Скоро</div>
+                </div>
+            </div>
+
+            <!-- Баллы -->
+            <div class="card card-points" data-page="points">
+                <div class="card-content">
+                    <div class="points-icon">🪙</div>
+                    <h3 class="card-title">Баллы</h3>
+                    <p class="points-value">0 ₽</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Подарочные сертификаты -->
+        <div class="gift-section" data-page="gifts">
+            <div class="gift-content">
+                <div class="gift-icon">🎁</div>
+                <h3 class="gift-title">Подарочные сертификаты</h3>
+            </div>
+            <button class="gift-arrow">→</button>
+        </div>
+
+        <!-- Дополнительные разделы -->
+        <div class="additional-menu">
+            <div class="menu-item" data-page="prices">
+                <span class="menu-icon">💰</span>
+                <span class="menu-text">Цены на услуги</span>
+            </div>
+            <div class="menu-item" data-page="about">
+                <span class="menu-icon">ℹ️</span>
+                <span class="menu-text">О клинике</span>
+            </div>
+            <div class="menu-item" data-page="promotions">
+                <span class="menu-icon">🎁</span>
+                <span class="menu-text">Акции</span>
+            </div>
+            <div class="menu-item" data-page="contacts">
+                <span class="menu-icon">📞</span>
+                <span class="menu-text">Контакты</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>📍 г. Екатеринбург, ул. Ленина, 25</p>
+            <p>📞 <a href="tel:+73432009999">+7 (343) 200-99-99</a></p>
+            <p>🕐 Ежедневно: 8:00 - 22:00</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
+
